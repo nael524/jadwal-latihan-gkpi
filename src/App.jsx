@@ -298,8 +298,49 @@ const SCHEDULE_DATA = [
     hasSpecialSnack: false,
     snackTitle: 'Air Mineral (Clean Q)',
     snackNote: 'Air Mineral Clean Q Disediakan Panitia'
-  },{
+  }, {
     id: 25,
+    day: 'Selasa',
+    date: '08 Desember 2026',
+    time: '19.00 Malam',
+    location: 'Gereja GKPI Immanuel',
+    activity: 'Latihan Kegiatan Natal',
+    hasSpecialSnack: false,
+    snackTitle: 'Air Mineral (Clean Q)',
+    snackNote: 'Air Mineral Clean Q Disediakan Panitia'
+  }, {
+    id: 26,
+    day: 'Rabu',
+    date: '09 Desember 2026',
+    time: '19.00 Malam',
+    location: 'Gereja GKPI Immanuel',
+    activity: 'Latihan Kegiatan Natal',
+    hasSpecialSnack: false,
+    snackTitle: 'Air Mineral (Clean Q)',
+    snackNote: 'Air Mineral Clean Q Disediakan Panitia'
+  }, {
+    id: 27,
+    day: 'Kamis',
+    date: '10 Desember 2026',
+    time: '19.00 Malam',
+    location: 'Gereja GKPI Immanuel',
+    activity: 'Latihan Koor Natal',
+    hasSpecialSnack: false,
+    snackTitle: 'Air Mineral (Clean Q)',
+    snackNote: 'Air Mineral Clean Q Disediakan Panitia'
+  },{
+    id: 28,
+    day: 'Jumat',
+    date: '11 Desember 2026',
+    time: '19.00 Malam',
+    location: 'Gereja GKPI Immanuel',
+    activity: 'Latihan Gabungan',
+    hasSpecialSnack: false,
+    snackTitle: 'Air Mineral (Clean Q)',
+    snackNote: 'Air Mineral Clean Q Disediakan Panitia'
+  }
+  ,{
+    id: 29,
     day: 'Selasa',
     date: '15 Desember 2026',
     time: '19.00 Malam',
@@ -310,9 +351,9 @@ const SCHEDULE_DATA = [
     snackNote: 'Makan Roti & Minum Bandrek dan Lainnya Ditanggung Gereja'
   }
   ,{
-    id: 26,
+    id: 30,
     day: 'Kamis',
-    date: '15 Desember 2026',
+    date: '17 Desember 2026',
     time: '19.00 Malam',
     location: 'Gereja GKPI Immanuel',
     activity: 'JR Bersih',

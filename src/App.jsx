@@ -287,8 +287,19 @@ const SCHEDULE_DATA = [
     hasSpecialSnack: false,
     snackTitle: 'Air Mineral (Clean Q)',
     snackNote: 'Air Mineral Clean Q Disediakan Panitia'
-  },{
+  },
+  {
     id: 24,
+    day: 'Minggu',
+    date: '06 Desember 2026',
+    time: '14.00 Siang',
+    location: 'Gereja GKPI Immanuel',
+    activity: 'Latihan Koor Natal',
+    hasSpecialSnack: false,
+    snackTitle: 'Air Mineral (Clean Q)',
+    snackNote: 'Air Mineral Clean Q Disediakan Panitia'
+  },{
+    id: 25,
     day: 'Selasa',
     date: '15 Desember 2026',
     time: '19.00 Malam',
@@ -299,7 +310,7 @@ const SCHEDULE_DATA = [
     snackNote: 'Makan Roti & Minum Bandrek dan Lainnya Ditanggung Gereja'
   }
   ,{
-    id: 25,
+    id: 26,
     day: 'Kamis',
     date: '15 Desember 2026',
     time: '19.00 Malam',
